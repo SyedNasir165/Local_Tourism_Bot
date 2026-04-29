@@ -1,0 +1,17 @@
+# Environments
+tourism_env/
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases and Documents
+chroma_db/
+uploaded_docs/
